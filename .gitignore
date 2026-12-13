@@ -1,0 +1,10 @@
+__pycache__/
+node_modules/
+*.pyc
+.DS_Store
+registro_*.txt
+documento/informe.docx
+documento/informe.pdf
+documento/paginas.json
+figuras/
+tablas/

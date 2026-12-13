@@ -1,0 +1,6 @@
+{
+  "name": "informe-coyuntura",
+  "private": true,
+  "description": "Generador del documento Word del informe de coyuntura",
+  "dependencies": { "docx": "^9.0.0" }
+}
