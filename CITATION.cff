@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "Si utiliza este código, cite el repositorio y el informe correspondiente."
+title: "Scripts de replicación de los informes de coyuntura económica de Meta, Casanare y Arauca 2023-2026"
+type: software
+authors:
+  - family-names: "Caicedo Mosquera"
+    given-names: "Dorcas Saray"
+    orcid: "https://orcid.org/0000-0001-7061-5973"
+    affiliation: "Universidad de los Llanos"
+repository-code: "https://github.com/Dorcas-Mosquera/informes-coyuntura-replicacion"
+date-released: 2026-12-12
+keywords:
+  - economía regional
+  - coyuntura económica
+  - investigación reproducible
+  - Colombia
+references:
+  - type: report
+    title: "Coyuntura económica del Meta 2023-2026: enfoque de género y conflicto armado"
+    authors:
+    - family-names: "Caicedo Mosquera"
+      given-names: "Dorcas Saray"
+      orcid: "https://orcid.org/0000-0001-7061-5973"
+    year: 2026
+    version: "1.0"
+    publisher:
+      name: "Zenodo"
+    doi: "10.5281/zenodo.25137478"
+  - type: report
+    title: "Coyuntura económica de Casanare 2023-2026: enfoque de género y conflicto armado"
+    authors:
+    - family-names: "Caicedo Mosquera"
+      given-names: "Dorcas Saray"
+      orcid: "https://orcid.org/0000-0001-7061-5973"
+    year: 2026
+    version: "1.0"
+    publisher:
+      name: "Zenodo"
+    doi: "10.5281/zenodo.25139076"
+  - type: report
+    title: "Coyuntura económica de Arauca 2023-2026: enfoque de género y conflicto armado"
+    authors:
+    - family-names: "Caicedo Mosquera"
+      given-names: "Dorcas Saray"
+      orcid: "https://orcid.org/0000-0001-7061-5973"
+    year: 2026
+    version: "1.0"
+    publisher:
+      name: "Zenodo"
+    doi: "10.5281/zenodo.25139555"
