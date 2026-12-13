@@ -1,15 +1,33 @@
 # Scripts de replicación de los informes de coyuntura económica
 
 Esta carpeta contiene el código con el que se produjeron los informes de coyuntura económica
-publicados en Zenodo por Dorcas Saray Caicedo Mosquera (Universidad de los Llanos). Cada
-subcarpeta corresponde a un departamento y permite reproducir, a partir de las bases de datos
-originales, todas las cifras, tablas y figuras del informe, además del documento en Word y PDF.
+publicados en Zenodo por Dorcas Saray Caicedo Mosquera (Universidad de los Llanos). Las carpetas
+meta, casanare, arauca y vichada corresponden cada una a un departamento. La carpeta regiones produce
+los seis informes de las regiones naturales de Colombia y el informe comparativo entre regiones. Todas
+permiten reproducir, a partir de las bases de datos originales, las cifras, tablas y figuras de cada
+informe, además del documento en Word y PDF.
 
 | Carpeta | Informe | DOI |
 |---|---|---|
 | meta | Coyuntura económica del Meta 2023-2026 | https://doi.org/10.5281/zenodo.25137478 |
 | casanare | Coyuntura económica de Casanare 2023-2026 | https://doi.org/10.5281/zenodo.25139076 |
 | arauca | Coyuntura económica de Arauca 2023-2026 | https://doi.org/10.5281/zenodo.25139555 |
+| vichada | Coyuntura económica de Vichada 2023-2026 | https://doi.org/10.5281/zenodo.25140954 |
+| regiones | Coyuntura económica de la Orinoquía 2023-2026 | https://doi.org/10.5281/zenodo.25141262 |
+| regiones | Coyuntura económica de la región Caribe 2023-2026 | https://doi.org/10.5281/zenodo.25141256 |
+| regiones | Coyuntura económica de la región Andina 2023-2026 | https://doi.org/10.5281/zenodo.25141258 |
+| regiones | Coyuntura económica de la región Pacífica 2023-2026 | https://doi.org/10.5281/zenodo.25141260 |
+| regiones | Coyuntura económica de la Amazonía 2023-2026 | https://doi.org/10.5281/zenodo.25141264 |
+| regiones | Coyuntura económica de la región Insular 2023-2026 | https://doi.org/10.5281/zenodo.25141266 |
+| regiones | Coyuntura económica de las regiones de Colombia 2023-2026: comparativo de las seis regiones | https://doi.org/10.5281/zenodo.25141270 |
+
+## Informes regionales
+
+Los informes regionales agregan los datos de los departamentos de cada región. Los valores regionales
+de tasas y porcentajes son promedios ponderados por la población de cada departamento mientras que el
+PIB, la población y las víctimas se suman directamente. En cada informe regional los departamentos se
+comparan entre sí y con el promedio nacional. La región Insular, que tiene un solo departamento, se
+compara con las otras cinco regiones. El orden de ejecución está en `regiones/README.md`.
 
 ## Requisitos
 
@@ -35,12 +53,13 @@ indica su ubicación antes de ejecutar:
     npm install
     bash ejecutar_todo.sh
 
-Al terminar, el informe queda en `documento/informe.docx` y `documento/informe.pdf`. Los pasos
+Al terminar, el informe queda en `documento/informe.docx` y `documento/informe.pdf`. Los informes
+regionales se generan de otra forma, descrita en `regiones/README.md`. Los pasos
 también pueden ejecutarse uno por uno, en el orden de su número, como se explica en el README de
 cada departamento.
 
 ## Comprobación
 
-Antes de entregar esta carpeta se ejecutó cada informe desde cero con las bases de datos originales.
-El texto de los tres PDF regenerados es idéntico al de los informes publicados, al igual que las
+Antes de publicar las carpetas meta, casanare y arauca se ejecutó cada informe desde cero con las
+bases de datos originales. El texto de los tres PDF regenerados es idéntico al de los informes publicados, al igual que las
 tablas y las figuras, con una sola excepción explicada en el README del Meta.

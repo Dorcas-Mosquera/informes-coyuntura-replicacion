@@ -8,3 +8,14 @@ documento/informe.pdf
 documento/paginas.json
 figuras/
 tablas/
+.cache/
+facts.json
+# Salidas generadas por los scripts de regiones
+regiones/datos_regiones.json
+regiones/caribe/
+regiones/andina/
+regiones/pacifica/
+regiones/orinoquia/
+regiones/amazonia/
+regiones/insular/
+regiones/comparativo/

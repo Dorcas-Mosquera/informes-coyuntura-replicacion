@@ -1,7 +1,8 @@
 cff-version: 1.2.0
 message: "Si utiliza este código, cite el repositorio y el informe correspondiente."
-title: "Scripts de replicación de los informes de coyuntura económica de Meta, Casanare y Arauca 2023-2026"
+title: "Scripts de replicación de los informes de coyuntura económica 2023-2026: departamentos de la Orinoquía y regiones de Colombia"
 type: software
+abstract: "Código en Python y Node.js que reproduce, a partir de las bases de datos oficiales, las cifras, tablas, figuras y documentos de los informes de coyuntura económica 2023-2026 publicados en Zenodo: los informes departamentales de Meta, Casanare, Arauca y Vichada, los seis informes de las regiones naturales de Colombia (Orinoquía, Caribe, Andina, Pacífica, Amazonía e Insular) y el informe comparativo entre regiones. En los informes regionales las tasas y porcentajes son promedios ponderados por población, y el PIB, la población y las víctimas se suman."
 authors:
   - family-names: "Caicedo Mosquera"
     given-names: "Dorcas Saray"
@@ -48,3 +49,91 @@ references:
     publisher:
       name: "Zenodo"
     doi: "10.5281/zenodo.25139555"
+  - type: report
+    title: "Coyuntura económica de Vichada 2023-2026: enfoque de género y conflicto armado"
+    authors:
+    - family-names: "Caicedo Mosquera"
+      given-names: "Dorcas Saray"
+      orcid: "https://orcid.org/0000-0001-7061-5973"
+    year: 2026
+    version: "1.0"
+    publisher:
+      name: "Zenodo"
+    doi: "10.5281/zenodo.25140954"
+  - type: report
+    title: "Coyuntura económica de la Orinoquía 2023-2026: diagnóstico regional con enfoque de género y conflicto armado"
+    authors:
+    - family-names: "Caicedo Mosquera"
+      given-names: "Dorcas Saray"
+      orcid: "https://orcid.org/0000-0001-7061-5973"
+    year: 2026
+    version: "1.0"
+    publisher:
+      name: "Zenodo"
+    doi: "10.5281/zenodo.25141262"
+  - type: report
+    title: "Coyuntura económica de la región Caribe 2023-2026: diagnóstico regional con enfoque de género y conflicto armado"
+    authors:
+    - family-names: "Caicedo Mosquera"
+      given-names: "Dorcas Saray"
+      orcid: "https://orcid.org/0000-0001-7061-5973"
+    year: 2026
+    version: "1.0"
+    publisher:
+      name: "Zenodo"
+    doi: "10.5281/zenodo.25141256"
+  - type: report
+    title: "Coyuntura económica de la región Andina 2023-2026: diagnóstico regional con enfoque de género y conflicto armado"
+    authors:
+    - family-names: "Caicedo Mosquera"
+      given-names: "Dorcas Saray"
+      orcid: "https://orcid.org/0000-0001-7061-5973"
+    year: 2026
+    version: "1.0"
+    publisher:
+      name: "Zenodo"
+    doi: "10.5281/zenodo.25141258"
+  - type: report
+    title: "Coyuntura económica de la región Pacífica 2023-2026: diagnóstico regional con enfoque de género y conflicto armado"
+    authors:
+    - family-names: "Caicedo Mosquera"
+      given-names: "Dorcas Saray"
+      orcid: "https://orcid.org/0000-0001-7061-5973"
+    year: 2026
+    version: "1.0"
+    publisher:
+      name: "Zenodo"
+    doi: "10.5281/zenodo.25141260"
+  - type: report
+    title: "Coyuntura económica de la Amazonía 2023-2026: diagnóstico regional con enfoque de género y conflicto armado"
+    authors:
+    - family-names: "Caicedo Mosquera"
+      given-names: "Dorcas Saray"
+      orcid: "https://orcid.org/0000-0001-7061-5973"
+    year: 2026
+    version: "1.0"
+    publisher:
+      name: "Zenodo"
+    doi: "10.5281/zenodo.25141264"
+  - type: report
+    title: "Coyuntura económica de la región Insular 2023-2026: diagnóstico regional con enfoque de género y conflicto armado"
+    authors:
+    - family-names: "Caicedo Mosquera"
+      given-names: "Dorcas Saray"
+      orcid: "https://orcid.org/0000-0001-7061-5973"
+    year: 2026
+    version: "1.0"
+    publisher:
+      name: "Zenodo"
+    doi: "10.5281/zenodo.25141266"
+  - type: report
+    title: "Coyuntura económica de las regiones de Colombia 2023-2026: análisis comparativo de las seis regiones naturales"
+    authors:
+    - family-names: "Caicedo Mosquera"
+      given-names: "Dorcas Saray"
+      orcid: "https://orcid.org/0000-0001-7061-5973"
+    year: 2026
+    version: "1.0"
+    publisher:
+      name: "Zenodo"
+    doi: "10.5281/zenodo.25141270"
